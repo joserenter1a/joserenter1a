@@ -7,4 +7,4 @@ Read my latest [article!](https://medium.com/@joserenteriaswe/architecting-high-
 
 Play me new Game: [Geo Snipe](https://geosnipe.fun)
 
-![GitHub Stats](https://ghstats.dev/api/card?username=YOUR_USERNAME)
+![GitHub Stats](https://ghstats.dev/api/card?username=joserenter1a)
